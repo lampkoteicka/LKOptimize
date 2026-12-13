@@ -20,4 +20,4 @@
 ## Контакты
 
 * Telegram: [@Lamp_koteicka](https://t.me)
-* Почта: `koteickapro@gmail.com`
+* Почта: `lampkoteicka@gmail.com`
